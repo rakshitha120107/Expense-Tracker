@@ -23,13 +23,13 @@ Finora provides a simple and organized dashboard for managing personal financial
 ## Screenshots
 
 ### Dashboard
-![Finora Dashboard](screenshots/dashboard.png)
+![Finora Dashboard](dashboard.png)
 
 ### Transaction Management
-![Finora Transactions](screenshots/transactions.png)
+![Finora Transactions](transactions.png)
 
 ### Financial Analytics
-![Finora Analytics](screenshots/analytics.png)
+![Finora Analytics](analytics.png)
 
 ## Technologies Used
 
